@@ -1,0 +1,8 @@
+{
+    "tenant_id": "your-tenant-id-here",
+    "client_id": "your-client-id-here",
+    "client_secret": "your-client-secret-here",
+    "token_url": "https://login.microsoftonline.com/your-tenant-id/oauth2/v2.0/token",
+    "resource_url": "https://your-org.crm.dynamics.com",
+    "api_base_url": "https://your-org.crm.dynamics.com/api/data/v9.2"
+} 

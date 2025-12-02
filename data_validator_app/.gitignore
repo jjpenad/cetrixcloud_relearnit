@@ -1,0 +1,76 @@
+import/
+
+# --- Python --- #
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+.eggs/
+*.manifest
+*.spec
+*.tmp
+*.log
+
+# Virtual environments
+venv/
+.env/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+.profile
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+.tox/
+.nox/
+htmlcov/
+
+# MyPy / static analysis
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+
+# Flask
+instance/
+.webassets-cache
+
+# FastAPI
+__pypackages__/
+
+# Environment variables
+.env
+.env.*
+*.env
+
+# IDE editors
+.vscode/
+.idea/
+.spyproject/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
